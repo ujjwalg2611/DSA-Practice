@@ -178,6 +178,7 @@
 | [0836-rectangle-overlap](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -658,6 +659,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0275-h-index-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0300-longest-increasing-subsequence) |
+| [1201-ugly-number-iii](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -791,6 +793,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0204-count-primes) |
+| [1201-ugly-number-iii](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ujjwalg2611/DSA-Practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ujjwalg2611/DSA-Practice/tree/master/3312-sorted-gcd-pair-queries) |
@@ -802,6 +805,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ujjwalg2611/DSA-Practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -943,10 +947,12 @@
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0365-water-and-jug-problem) |
+| [1201-ugly-number-iii](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0365-water-and-jug-problem) |
+| [1201-ugly-number-iii](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1201-ugly-number-iii) |
 ## Extended Euclidean Algorithm
 |  |
 | ------- |
@@ -993,4 +999,12 @@
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ujjwalg2611/DSA-Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
