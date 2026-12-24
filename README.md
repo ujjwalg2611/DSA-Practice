@@ -174,6 +174,7 @@
 | [0204-count-primes](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0204-count-primes) |
 | [0264-ugly-number-ii](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0264-ugly-number-ii) |
 | [0292-nim-game](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0319-bulb-switcher) |
 | [0365-water-and-jug-problem](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0365-water-and-jug-problem) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0412-fizz-buzz) |
@@ -759,6 +760,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0319-bulb-switcher) |
 ## Game Theory
 |  |
 | ------- |
