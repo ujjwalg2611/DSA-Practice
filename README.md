@@ -706,6 +706,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0300-longest-increasing-subsequence) |
 | [1201-ugly-number-iii](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ujjwalg2611/DSA-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -1069,4 +1070,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ujjwalg2611/DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ujjwalg2611/DSA-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
